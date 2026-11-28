@@ -106,6 +106,11 @@ outside the add-in folder, so updating does not reset those preferences.
   checked.
 - If Windows reports a missing DLL, confirm that the entire `bin\windows-x86_64`
   folder was copied, including all DLL files.
+- If the Releases page offers only **Source code (zip)** and **Source code
+  (tar.gz)**, the packaged Windows add-in is missing. Those source archives do
+  not include `stl2step.exe`. Use the attached `stl2step-fusion-<tag>-windows-x64.zip`
+  when available; report a missing Windows asset rather than installing a source
+  archive. The converter runs through Fusion; there is no standalone installer.
 
 ## Relationship to stl2step
 
