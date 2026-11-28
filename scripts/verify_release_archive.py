@@ -17,7 +17,9 @@ def verify_archive(archive: Path, addon_dir: str = "Stl2StepFusion") -> None:
             "README.md",
             "THIRD_PARTY_NOTICES.md",
             "config/engine-release.json",
-            f"{prefix}package.xml",
+            f"{prefix}Stl2StepFusion.manifest",
+            f"{prefix}Stl2StepFusion.py",
+            f"{prefix}engine.py",
             f"{prefix}bin/windows-x86_64/stl2step.exe",
         }
         missing = sorted(required - names)
